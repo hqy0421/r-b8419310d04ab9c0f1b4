@@ -1,0 +1,230 @@
+[
+  {
+    "id": "m40-early",
+    "publication": "MM-40",
+    "edition": "R1",
+    "page": 8,
+    "section": "2.2",
+    "paragraph": 1,
+    "text": "On the calibration card, align the pointer with the first square.",
+    "operation": "check-calibration",
+    "action": "square-one",
+    "group": "calibration-mark",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "1.0.0",
+      "max_firmware": "1.9.9",
+      "min_serial": 1000,
+      "max_serial": 1199,
+      "options": {}
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m40-early-correction",
+    "publication": "COR-40-A",
+    "edition": "1",
+    "page": 1,
+    "section": "A",
+    "paragraph": 1,
+    "text": "On the calibration card, align the pointer with the second square.",
+    "operation": "check-calibration",
+    "action": "square-two",
+    "group": "calibration-mark",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "1.8.0",
+      "max_firmware": "1.9.9",
+      "min_serial": 1100,
+      "max_serial": 1199,
+      "options": {}
+    },
+    "supersedes": [
+      "m40-early"
+    ]
+  },
+  {
+    "id": "m40-late",
+    "publication": "MM-40",
+    "edition": "R3",
+    "page": 14,
+    "section": "3.1",
+    "paragraph": 1,
+    "text": "Align the pointer with the circle on the blue calibration card.",
+    "operation": "check-calibration",
+    "action": "blue-circle",
+    "group": "calibration-mark",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "2.0.0",
+      "max_firmware": "3.0.0",
+      "min_serial": 1200,
+      "max_serial": 1999,
+      "options": {}
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m42-universal",
+    "publication": "MM-42",
+    "edition": "R1",
+    "page": 11,
+    "section": "2.1",
+    "paragraph": 1,
+    "text": "Use the first triangle on the calibration card.",
+    "operation": "check-calibration",
+    "action": "triangle",
+    "group": "calibration-mark",
+    "scope": {
+      "model": "M-42",
+      "role": "module",
+      "min_firmware": "1.0.0",
+      "max_firmware": "3.0.0",
+      "min_serial": 1000,
+      "max_serial": 1999,
+      "options": {}
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m40-dial-first",
+    "publication": "MM-40",
+    "edition": "R1",
+    "page": 17,
+    "section": "4.1",
+    "paragraph": 1,
+    "text": "Rotate the loose demonstration dial toward the square marker.",
+    "operation": "align-dial",
+    "action": "square",
+    "group": "dial-direction",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "1.0.0",
+      "max_firmware": "1.9.9",
+      "min_serial": 1000,
+      "max_serial": 1199,
+      "options": {}
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m40-dial-second",
+    "publication": "NOTE-40-B",
+    "edition": "1",
+    "page": 2,
+    "section": "B",
+    "paragraph": 1,
+    "text": "Rotate the loose demonstration dial toward the triangle marker.",
+    "operation": "align-dial",
+    "action": "triangle",
+    "group": "dial-direction",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "1.5.0",
+      "max_firmware": "1.9.9",
+      "min_serial": 1150,
+      "max_serial": 1199,
+      "options": {}
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m40-dial-late",
+    "publication": "MM-40",
+    "edition": "R3",
+    "page": 23,
+    "section": "5.1",
+    "paragraph": 1,
+    "text": "Rotate the loose demonstration dial toward the bar marker.",
+    "operation": "align-dial",
+    "action": "bar",
+    "group": "dial-direction",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "2.0.0",
+      "max_firmware": "3.0.0",
+      "min_serial": 1200,
+      "max_serial": 1999,
+      "options": {}
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m40-deep",
+    "publication": "MM-40",
+    "edition": "R1",
+    "page": 19,
+    "section": "5.1",
+    "paragraph": 1,
+    "text": "Set the felt insert beside the blue tab on the practice carrier.",
+    "operation": "fit-insert",
+    "action": "blue-tab",
+    "group": "insert-position",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "1.0.0",
+      "max_firmware": "1.9.9",
+      "min_serial": 1000,
+      "max_serial": 1199,
+      "options": {
+        "carrier": "deep"
+      }
+    },
+    "supersedes": []
+  },
+  {
+    "id": "m40-shallow",
+    "publication": "MM-40",
+    "edition": "R3",
+    "page": 24,
+    "section": "6.1",
+    "paragraph": 1,
+    "text": "Set the felt insert beside the gray tab on the practice carrier.",
+    "operation": "fit-insert",
+    "action": "gray-tab",
+    "group": "insert-position",
+    "scope": {
+      "model": "M-40",
+      "role": "module",
+      "min_firmware": "2.0.0",
+      "max_firmware": "3.0.0",
+      "min_serial": 1200,
+      "max_serial": 1999,
+      "options": {
+        "carrier": "shallow"
+      }
+    },
+    "supersedes": []
+  },
+  {
+    "id": "h50-label",
+    "publication": "MM-50",
+    "edition": "R2",
+    "page": 4,
+    "section": "1.3",
+    "paragraph": 1,
+    "text": "Set the removable sample label above the dotted line.",
+    "operation": "read-label",
+    "action": "above",
+    "group": "label-position",
+    "scope": {
+      "model": "H-50",
+      "role": "host",
+      "min_firmware": "1.0.0",
+      "max_firmware": "1.9.9",
+      "min_serial": 5000,
+      "max_serial": 5999,
+      "options": {
+        "panel": "matte"
+      }
+    },
+    "supersedes": []
+  }
+]

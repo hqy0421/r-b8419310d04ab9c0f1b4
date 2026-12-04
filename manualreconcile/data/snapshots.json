@@ -1,0 +1,93 @@
+[
+  {
+    "id": "mixed-rack",
+    "label": "Mixed Prism modules",
+    "components": [
+      {
+        "slot": "host",
+        "role": "host",
+        "model": "H-50",
+        "name": "Slate",
+        "firmware": "1.4.0",
+        "serial": 5012,
+        "options": {
+          "panel": "matte"
+        }
+      },
+      {
+        "slot": "left",
+        "role": "module",
+        "model": "M-40",
+        "name": "Prism",
+        "firmware": "1.9.9",
+        "serial": 1199,
+        "options": {
+          "carrier": "deep"
+        }
+      },
+      {
+        "slot": "right",
+        "role": "module",
+        "model": "M-40",
+        "name": "Prism",
+        "firmware": "2.0.0",
+        "serial": 1200,
+        "options": {
+          "carrier": "shallow"
+        }
+      }
+    ]
+  },
+  {
+    "id": "prism-42",
+    "label": "Prism alternate model",
+    "components": [
+      {
+        "slot": "host",
+        "role": "host",
+        "model": "H-50",
+        "name": "Slate",
+        "firmware": "1.4.0",
+        "serial": 5012,
+        "options": {
+          "panel": "matte"
+        }
+      },
+      {
+        "slot": "left",
+        "role": "module",
+        "model": "M-42",
+        "name": "Prism",
+        "firmware": "2.0.0",
+        "serial": 1200,
+        "options": {}
+      }
+    ]
+  },
+  {
+    "id": "option-unknown",
+    "label": "Carrier type unconfirmed",
+    "components": [
+      {
+        "slot": "host",
+        "role": "host",
+        "model": "H-50",
+        "name": "Slate",
+        "firmware": "1.4.0",
+        "serial": 5012,
+        "options": {
+          "panel": "matte"
+        }
+      },
+      {
+        "slot": "left",
+        "role": "module",
+        "model": "M-40",
+        "name": "Prism",
+        "firmware": "1.9.9",
+        "serial": 1199,
+        "options": {}
+      }
+    ]
+  }
+]
